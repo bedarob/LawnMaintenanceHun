@@ -52,7 +52,7 @@ Ez a dokumentum egy magasan optimalizált, professzionális éves fenntartási p
 ### Júniustól Augusztusig (3–4 hetente)
 *Cél: Nyári kondíció megőrzése és a hidrofób (száraz) foltok kialakulásának megelőzése.*
 
-* **Talajbeöntözés (AquaMix - Legkisebb, 0.2%-os / 1:500 állás):**
+* **Talajbeöntözés (AquaMix - Legkisebb, 0.5%-os / 1:500 állás):**
     * *ICL H2Pro Liquid Talajnedvesítő:* ~35 ml *(Kritikus az egyenletes talajnedvesség fenntartásához)*
     * *Humin Garden Sol:* 350 ml
     * *Amalgerol:* 350 ml
