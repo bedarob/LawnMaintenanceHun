@@ -9,18 +9,17 @@ Ez a dokumentum egy magasan optimalizált, professzionális éves fenntartási p
 ### A gyep jellemzői
 * **Teljes terület:** 350 m²
 * **Fűmag keverék:** Prémium **DSV Summer Lawn** és **Barenbrug Sun and Shade** keveréke (2025. májusi telepítés).
-* **Vágásmagasság:** Állandó **45–55 mm** között tartva (óvja a fű koronáját és optimalizálja a fotoszintézist).
+* **Vágásmagasság:** Állandó **55–65 mm** között tartva (óvja a fű koronáját és optimalizálja a fotoszintézist).
 
 ### Eszközpark
 * **Talajbeöntözés / Talajjavítás:** *Birchmeier AquaMix* adagoló (a víznyomáshoz igazítva).
 * **Lombon keresztüli kezelések:** *Parkside 16 literes háti permetező* (közepes/durva cseppes fúvókával a levélzet megfelelő lefedettségéért).
 
 ### Öntözési protokoll (Optimalizált)
-* **Váltás a ritkább, de kiadósabb öntözésre:** A 2-3 naponta történő 20-30 perces locsolást át kell alakítani **mély és ritkább öntözési ciklusokra**.
-* **Célmennyiség:** Alkalmanként **15–20 mm csapadék**, hetente mindössze 1–2 alkalommal, a kora reggeli órákban kijuttatva. Ez a gyökérzetet a mélyebb talajrétegek felé kényszeríti, maximalizálva a nyári hő- és szárazságtűrést.
+* **Célmennyiség:** Alkalmanként **15–20 mm csapadék**, hetente mindössze 1-2 alkalommal, a kora reggeli órákban kijuttatva. Ez a gyökérzetet a mélyebb talajrétegek felé kényszeríti, maximalizálva a nyári hő- és szárazságtűrést.
 * **Öntözőrendszer elemei:**
-    * **200 m²-es zóna:** 3 db Gardena AquaZoom L
-    * **150 m²-es zóna:** 2 db Gardena OS140
+    * **200 m²-es zóna:** 3 kör, összesen 17 db Hunter fejjel
+    * **150 m²-es zóna:** 3 kör, összesen 16 db Hunter fejjel
 
 ---
 
@@ -30,7 +29,7 @@ Ez a dokumentum egy magasan optimalizált, professzionális éves fenntartási p
 *Cél: A talajhőmérséklet tartósan 12°C felett van, fagyveszély elmúlt.*
 
 * **Granulált gyeptrágya:** *Landscaper Pro Maintenance* VAGY *Sportmaster CRF HighN* (A tavaszi levélzet regenerációjára).
-* **Talajbeöntözés (AquaMix - Legkisebb, 0.2%-os / 1:500 állás):**
+* **Talajbeöntözés (AquaMix - Második, 0.5%-os / 1:200 állás):**
     * *Humin Garden Sol:* 350 ml
     * *Amalgerol:* 350 ml
 * **Lombtrágya permetezés (Parkside permetező):**
@@ -40,34 +39,36 @@ Ez a dokumentum egy magasan optimalizált, professzionális éves fenntartási p
 ### Május vége / Június eleje
 *Cél: Nyár előtti sejtfalerősítés és stresszre való felkészítés.*
 
-* **Granulált gyeptrágya:** *Sportmaster CRF HighK* (Kálium-túlsúlyos keverék a sejtfalak megerősítésére a hőség és a szárazság ellen).
-* **Talajbeöntözés (AquaMix - Legkisebb, 0.2%-os / 1:500 állás):**
+* **Granulált gyeptrágya:** *Sportmaster CRF HighK* (Kálium-túlsúlyos keverék a sejtfalak megerősítésére a hőség és a szárazság ellen). (Biosol Forte mindig mellé!)
+* **Talajbeöntözés (AquaMix - Második, 0.5%-os / 1:200 állás):**
     * *ICL H2Pro Liquid Talajnedvesítő:* ~35 ml
     * *Humin Garden Sol:* 350 ml
     * *Amalgerol:* 350 ml
-* **Lombtrágya permetezés (Parkside permetező):**
-    * *Mr. Pitch Pázsit Pro Protect:* 350 ml
-    * *Mr. Pitch Alga Plus:* 150 ml (Aminosavak és algakivonatok a hőségtűrésért).
+* **Lombtrágya permetezés (16 literes Parkside permetező), mindkét területre, külön-külön:**
+    * *Nyomás:* 2bar, lassú gyalogló sebesség
+    * *Mr. Pitch Pázsit Pro Protect:* 500 ml
+    * *Mr. Pitch Alga Plus:* 300 ml (Aminosavak és algakivonatok a hőségtűrésért).
+    * * *Kijuttatási szabály:* Kizárólag a késő esti órákban, amikor a környezeti hőmérséklet 25°C alá süllyed, hogy elkerüljük a párolgást vagy a perzselést.
 
 ### Júniustól Augusztusig (3–4 hetente)
 *Cél: Nyári kondíció megőrzése és a hidrofób (száraz) foltok kialakulásának megelőzése.*
 
-* **Talajbeöntözés (AquaMix - Legkisebb, 0.5%-os / 1:500 állás):**
+* **Talajbeöntözés (AquaMix - Második, 0.5%-os / 1:200 állás):**
     * *ICL H2Pro Liquid Talajnedvesítő:* ~35 ml *(Kritikus az egyenletes talajnedvesség fenntartásához)*
     * *Humin Garden Sol:* 350 ml
     * *Amalgerol:* 350 ml
-* **Lombtrágya permetezés (Parkside permetező):**
-    * *Mr. Pitch Pázsit Pro Protect:* 350 ml
-    * *Mr. Pitch Alga Plus:* 150 ml
-    * *Kijuttatási szabály:* Kizárólag a késő esti órákban permetezz, amikor a környezeti hőmérséklet 25°C alá süllyed, hogy elkerüld a párolgást vagy a perzselést.
+* **Lombtrágya permetezés (16 literes Parkside permetező), mindkét területre, külön-külön:**
+    * *Nyomás:* 2bar, lassú gyalogló sebesség
+    * *Mr. Pitch Pázsit Pro Protect:* 500 ml
+    * *Mr. Pitch Alga Plus:* 300 ml
+    * *Kijuttatási szabály:* Kizárólag a késő esti órákban, amikor a környezeti hőmérséklet 25°C alá süllyed, hogy elkerüljük a párolgást vagy a perzselést.
 
 ### Szeptember eleje
 *Cél: Nyár utáni regeneráció és az őszi gyökérfejlődés támogatása.*
 
 * **Granulált gyeptrágya:** *Sportmaster CRF Balanced* (Kiegyensúlyozott nitrogén-kálium arány a szerkezeti helyreállításhoz).
 * **Talajbeöntözés:** *Elhagyható.* A talajszintű biostimulátorok ebben az időszakban általában szükségtelenek.
-* **Lombtrágya permetezés (Parkside permetező):**
-    * *ICL Sportmaster Liquid FE:* 350 ml VAGY *Mr. Pitch Pázsit Pro* + *Alga Plus* keverék.
+* **Lombtrágya permetezés (Parkside permetező) a szokásos módon!**
 
 ### Október vége / November eleje
 *Cél: Felkészítés a télre, fagyállóság fokozása és betegségmegelőzés.*
@@ -85,8 +86,8 @@ Ez a dokumentum egy magasan optimalizált, professzionális éves fenntartási p
 | **Talajjavító** | Humin Garden Sol | 350 ml | AquaMix | Huminsavas és fulvosavas talajépítés |
 | **Talajjavító** | Amalgerol | 350 ml | AquaMix | Mikroorganizmus és gyökérstimuláció |
 | **Talajnedvesítő** | ICL H2Pro Liquid | ~35 ml | AquaMix | Megszünteti a vízlepergető száraz foltokat |
-| **Lombtrágya** | Mr. Pitch Protect / Pro| 350 ml | Háti permetező | Általános növényi egészség és immunerő |
-| **Lombtrágya** | Mr. Pitch Alga Plus | 150 ml | Háti permetező | Hő- és szárazságstressz elleni védelem |
+| **Lombtrágya** | Mr. Pitch Protect / Pro| 500 ml | Háti permetező | Általános növényi egészség és immunerő |
+| **Lombtrágya** | Mr. Pitch Alga Plus | 300 ml | Háti permetező | Hő- és szárazságstressz elleni védelem |
 | **Lombtrágya** | ICL Sportmaster Liquid FE| 350–500 ml | Háti permetező | Gyors esztétikai zöldítés és szövetkeményítés |
 
 ---
